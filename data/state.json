@@ -175,7 +175,14 @@
   "j:charta:1": "2026-12-31",
   "j:amperos:1": "2026-12-31",
   "j:overjet:2": "2026-12-31",
-  "j:candid:1": "2026-12-31"
+  "j:candid:1": "2026-12-31",
+  "n:ed16bc5a7b6a": "2026-12-31",
+  "n:4af3ca618969": "2026-12-31",
+  "n:21587b7116f1": "2026-12-31",
+  "n:259a2836b622": "2026-12-31",
+  "n:7286ce5f1a78": "2026-12-31",
+  "n:648ffbfd4566": "2026-12-31",
+  "n:b5821e01c3c1": "2026-12-31"
  },
  "apify": {
   "month": "2026-12",
@@ -212,28 +219,28 @@
   },
   "recent": [],
   "firstSeen": {
-   "Athena": null,
-   "Athena Prod": null,
-   "Availity": null,
-   "CoverMyMeds": null,
-   "Dentrix Ascend": null,
-   "DHCS": null,
-   "DSN Atlas": null,
-   "eClinicalWorks": null,
-   "Elation": null,
-   "EyeMed": null,
-   "EZDerm": null,
-   "Glace": null,
-   "Health Net Provider": null,
-   "MEDENT": null,
-   "MedPoint Management": null,
-   "Netsmart": null,
-   "Pear": null,
-   "Preferred Ipa": null,
-   "TherapyNotes": null,
-   "UnitedHealthcare": null,
-   "UnitedHealthCare Member": null,
-   "Zedmed": null
+   "Athena": "2026-12-31",
+   "Athena Prod": "2026-12-31",
+   "Availity": "2026-12-31",
+   "CoverMyMeds": "2026-12-31",
+   "Dentrix Ascend": "2026-12-31",
+   "DHCS": "2026-12-31",
+   "DSN Atlas": "2026-12-31",
+   "eClinicalWorks": "2026-12-31",
+   "Elation": "2026-12-31",
+   "EyeMed": "2026-12-31",
+   "EZDerm": "2026-12-31",
+   "Glace": "2026-12-31",
+   "Health Net Provider": "2026-12-31",
+   "MEDENT": "2026-12-31",
+   "MedPoint Management": "2026-12-31",
+   "Netsmart": "2026-12-31",
+   "Pear": "2026-12-31",
+   "Preferred Ipa": "2026-12-31",
+   "TherapyNotes": "2026-12-31",
+   "UnitedHealthcare": "2026-12-31",
+   "UnitedHealthCare Member": "2026-12-31",
+   "Zedmed": "2026-12-31"
   }
  },
  "claims": {
@@ -286,8 +293,8 @@
    "changedAt": null
   },
   "ev_dive": {
-   "hash": "26e543088d9d",
-   "changedAt": null
+   "hash": "89a882fc912f",
+   "changedAt": "2026-12-31"
   },
   "ev_nextech": {
    "hash": "60df0695bf5b",
@@ -1145,8 +1152,8 @@
    "date": "2026-12-31",
    "sources": 14,
    "sourcesOk": 12,
-   "signals": 155,
-   "newSignals": 155,
+   "signals": 154,
+   "newSignals": 154,
    "projects": 21,
    "newProjects": 21,
    "projectValue": 0,
