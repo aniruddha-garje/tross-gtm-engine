@@ -1,0 +1,72 @@
+name: gtm-engine
+run-name: "${{ github.event_name == 'push' && 'publish site' || 'daily engine run' }}"
+
+# Runs the pipeline every day, saves the result to the repo, and republishes the site to GitHub Pages.
+# No secrets are needed. BLS_API_KEY is optional and only raises the BLS wage API's daily limit.
+# Publishing switches on by itself once the repo is public and Pages uses "GitHub Actions" as its source.
+on:
+  schedule:
+    - cron: "17 4 * * *"   # 04:17 UTC daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "pipeline/**", ".github/workflows/**"]
+
+concurrency:
+  group: engine
+  cancel-in-progress: false
+
+jobs:
+  engine:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run the engine
+        env:
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: node pipeline/run.mjs
+
+      - name: Save the run
+        run: |
+          git config user.name "gtm-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site/data/live.json site/data/discovered.csv
+          git diff --cached --quiet || git commit -m "engine run $(date -u +%F)"
+          git pull --rebase -X theirs origin main || true
+          git push
+
+  publish:
+    needs: engine
+    if: ${{ always() && !github.event.repository.private && (needs.engine.result == 'success' || needs.engine.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: kind
+        run: echo "template=$([ -f site/data/.template ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+      - if: steps.kind.outputs.template == 'no'
+        uses: actions/configure-pages@v5
+      - if: steps.kind.outputs.template == 'no'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        if: steps.kind.outputs.template == 'no'
+        uses: actions/deploy-pages@v4

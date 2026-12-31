@@ -1,0 +1,1167 @@
+{
+ "seen": {
+  "n:d23551b20524": "2026-12-31",
+  "n:4114c37aa515": "2026-12-31",
+  "n:4f1a96365cc1": "2026-12-31",
+  "n:38db782326f0": "2026-12-31",
+  "n:8d61659cca0f": "2026-12-31",
+  "n:5fd24c1bf8d5": "2026-12-31",
+  "n:ee42423fe9cb": "2026-12-31",
+  "n:44e9522e9077": "2026-12-31",
+  "n:48b8e083b80e": "2026-12-31",
+  "n:36051f0fcffa": "2026-12-31",
+  "n:5aad1ed0a861": "2026-12-31",
+  "n:1c9e31220cad": "2026-12-31",
+  "n:95f4616926f5": "2026-12-31",
+  "n:5b1428a0b23f": "2026-12-31",
+  "n:0614dedf5f05": "2026-12-31",
+  "n:dedf57a8b630": "2026-12-31",
+  "n:a40c1e0473b6": "2026-12-31",
+  "n:87678de488e5": "2026-12-31",
+  "n:d02d869d9ba3": "2026-12-31",
+  "n:72abb127ca14": "2026-12-31",
+  "n:435d77637137": "2026-12-31",
+  "n:73d5178e8a9c": "2026-12-31",
+  "n:e56eef28a344": "2026-12-31",
+  "n:46d7647d051d": "2026-12-31",
+  "n:ab9087d3a1a4": "2026-12-31",
+  "n:1ac59b5ffb96": "2026-12-31",
+  "n:2da6d9af621b": "2026-12-31",
+  "n:c28b45c5674c": "2026-12-31",
+  "n:4fdebef7b7ba": "2026-12-31",
+  "n:b833bab0641d": "2026-12-31",
+  "n:a72d313b127f": "2026-12-31",
+  "n:780868012213": "2026-12-31",
+  "n:4233812bd110": "2026-12-31",
+  "n:902e472a2e07": "2026-12-31",
+  "n:5e954dd9acfa": "2026-12-31",
+  "n:57799ad27998": "2026-12-31",
+  "n:d8861a7a0ea5": "2026-12-31",
+  "n:5721910f8346": "2026-12-31",
+  "n:5820a1e170fc": "2026-12-31",
+  "n:7c6c9f48c330": "2026-12-31",
+  "n:2a7f01a0cbf6": "2026-12-31",
+  "n:880bcfb790d5": "2026-12-31",
+  "n:491067715fae": "2026-12-31",
+  "n:1f40aa02605c": "2026-12-31",
+  "n:45694b1d3cec": "2026-12-31",
+  "n:bb375e91d01a": "2026-12-31",
+  "n:2306f4645493": "2026-12-31",
+  "n:a9e1b769f53d": "2026-12-31",
+  "n:5d203c1bab4e": "2026-12-31",
+  "n:220cb082c0b7": "2026-12-31",
+  "n:c5b9b7131292": "2026-12-31",
+  "n:c8eaf076d7b6": "2026-12-31",
+  "n:b5438f464366": "2026-12-31",
+  "n:e0ecca642ba7": "2026-12-31",
+  "n:ff23b91bb7b4": "2026-12-31",
+  "n:b4e3d763b15a": "2026-12-31",
+  "n:2fcdfc4065cc": "2026-12-31",
+  "n:ce84f25b9e68": "2026-12-31",
+  "n:41f3fda2de2e": "2026-12-31",
+  "n:c87fdc65cd23": "2026-12-31",
+  "n:780abdb5846a": "2026-12-31",
+  "n:1e44ec7028ab": "2026-12-31",
+  "n:56b158aa8261": "2026-12-31",
+  "n:77148d49e48e": "2026-12-31",
+  "n:006c0ccb7c45": "2026-12-31",
+  "n:962b2e40b560": "2026-12-31",
+  "n:457a76d453b1": "2026-12-31",
+  "n:0537d6d71abd": "2026-12-31",
+  "n:312ec3ab554d": "2026-12-31",
+  "n:824021edebfb": "2026-12-31",
+  "n:afbe6d4a33a2": "2026-12-31",
+  "n:392cfc1ee569": "2026-12-31",
+  "n:b8e6119bdf59": "2026-12-31",
+  "n:8b479813b52b": "2026-12-31",
+  "n:cbb7ff075f3f": "2026-12-31",
+  "n:97fb12d30b5b": "2026-12-31",
+  "n:007ce4134e9f": "2026-12-31",
+  "n:d4af06a8763e": "2026-12-31",
+  "n:3ca6cd126de4": "2026-12-31",
+  "n:53f03c96526f": "2026-12-31",
+  "n:f131a31f5fcf": "2026-12-31",
+  "n:87f311bb5358": "2026-12-31",
+  "n:45eb31f66526": "2026-12-31",
+  "n:d454c5804e89": "2026-12-31",
+  "n:c973be890384": "2026-12-31",
+  "n:218093997416": "2026-12-31",
+  "n:f634342a3fae": "2026-12-31",
+  "n:97bfacf8f625": "2026-12-31",
+  "n:df8e3ff53d30": "2026-12-31",
+  "n:a88ce5b09700": "2026-12-31",
+  "n:cfe1a33a2cc6": "2026-12-31",
+  "n:deafd14e3de9": "2026-12-31",
+  "n:8d290b6b48fa": "2026-12-31",
+  "n:341b00fe79ee": "2026-12-31",
+  "n:602ea569a371": "2026-12-31",
+  "n:090a422c398a": "2026-12-31",
+  "n:4b90a8547ddb": "2026-12-31",
+  "n:dc00a4037bbf": "2026-12-31",
+  "n:345055503711": "2026-12-31",
+  "n:d7bcbf04602b": "2026-12-31",
+  "n:7077354f94c8": "2026-12-31",
+  "n:f7e404c39062": "2026-12-31",
+  "n:c49460a30683": "2026-12-31",
+  "n:3b8793b10207": "2026-12-31",
+  "n:63fb2e973c48": "2026-12-31",
+  "n:742f699aefd1": "2026-12-31",
+  "n:466cea18819f": "2026-12-31",
+  "n:d35e12c50282": "2026-12-31",
+  "n:6e000d45fb22": "2026-12-31",
+  "n:606ba67da449": "2026-12-31",
+  "n:98a1aaa0c024": "2026-12-31",
+  "n:2b44f8402abb": "2026-12-31",
+  "n:183262473e54": "2026-12-31",
+  "n:c28932f52bb2": "2026-12-31",
+  "n:c1540ead7efb": "2026-12-31",
+  "n:59d4d68298e5": "2026-12-31",
+  "n:656470cb0945": "2026-12-31",
+  "n:8439f9ae9f4a": "2026-12-31",
+  "n:7ac461084a95": "2026-12-31",
+  "n:a14eea6f7910": "2026-12-31",
+  "n:aef3a43ef84e": "2026-12-31",
+  "n:101e3c114577": "2026-12-31",
+  "c:5ade736cd13a": "2026-12-31",
+  "c:10687483c7fd": "2026-12-31",
+  "c:50cae67fdc54": "2026-12-31",
+  "c:2f31810ec0c2": "2026-12-31",
+  "p:d77ab76b2241": "2026-12-31",
+  "p:2a461b0cb170": "2026-12-31",
+  "p:55831ce36333": "2026-12-31",
+  "p:1b82142c83bc": "2026-12-31",
+  "p:ebca36be3ba4": "2026-12-31",
+  "p:d9eb5bba22aa": "2026-12-31",
+  "p:014a94797d96": "2026-12-31",
+  "p:f2d267362395": "2026-12-31",
+  "p:dc1f68db8258": "2026-12-31",
+  "p:44fce4889117": "2026-12-31",
+  "p:28b62920de0e": "2026-12-31",
+  "p:122877950e9a": "2026-12-31",
+  "p:950f48f4281a": "2026-12-31",
+  "p:401a42637127": "2026-12-31",
+  "p:ec09617118e9": "2026-12-31",
+  "p:91e35f93cf6c": "2026-12-31",
+  "p:6256d65feb35": "2026-12-31",
+  "p:aa973a3ed628": "2026-12-31",
+  "p:c0beb3883528": "2026-12-31",
+  "p:7ca48b61da80": "2026-12-31",
+  "p:6c15a1e23ff5": "2026-12-31",
+  "c:7f4be14eeeae": "2026-12-31",
+  "c:b69b45b4c903": "2026-12-31",
+  "c:592b830954af": "2026-12-31",
+  "c:c73a1b8924e6": "2026-12-31",
+  "c:d1fa75d63435": "2026-12-31",
+  "c:d86d10ac399c": "2026-12-31",
+  "c:7b09a2f0a7ca": "2026-12-31",
+  "c:baab0de787cc": "2026-12-31",
+  "c:a13564bba725": "2026-12-31",
+  "c:e863facaf6c1": "2026-12-31",
+  "c:db36d4349dd0": "2026-12-31",
+  "c:95bfe018405a": "2026-12-31",
+  "c:f4501e085d6c": "2026-12-31",
+  "c:12879fe22d10": "2026-12-31",
+  "c:5773bacccf4c": "2026-12-31",
+  "c:efb541e1cd7d": "2026-12-31",
+  "j:duet:1": "2026-12-31",
+  "j:vocca:1": "2026-12-31",
+  "j:assort:2": "2026-12-31",
+  "j:tennr:6": "2026-12-31",
+  "j:prosper:1": "2026-12-31",
+  "j:axle:2": "2026-12-31",
+  "j:eleos:1": "2026-12-31",
+  "j:superdial:1": "2026-12-31",
+  "j:ascertain:1": "2026-12-31",
+  "j:charta:1": "2026-12-31",
+  "j:amperos:1": "2026-12-31",
+  "j:overjet:2": "2026-12-31",
+  "j:candid:1": "2026-12-31"
+ },
+ "apify": {
+  "month": "2026-12",
+  "spentUsd": 0,
+  "runs": []
+ },
+ "connectors": {
+  "day": "2026-12-31",
+  "integrations": 22,
+  "operations": 398,
+  "systems": {
+   "Athena": 56,
+   "Athena Prod": 50,
+   "Availity": 12,
+   "CoverMyMeds": 11,
+   "Dentrix Ascend": 30,
+   "DHCS": 2,
+   "DSN Atlas": 18,
+   "eClinicalWorks": 62,
+   "Elation": 35,
+   "EyeMed": 4,
+   "EZDerm": 38,
+   "Glace": 7,
+   "Health Net Provider": 22,
+   "MEDENT": 2,
+   "MedPoint Management": 19,
+   "Netsmart": 7,
+   "Pear": 1,
+   "Preferred Ipa": 1,
+   "TherapyNotes": 5,
+   "UnitedHealthcare": 5,
+   "UnitedHealthCare Member": 2,
+   "Zedmed": 9
+  },
+  "recent": [],
+  "firstSeen": {
+   "Athena": null,
+   "Athena Prod": null,
+   "Availity": null,
+   "CoverMyMeds": null,
+   "Dentrix Ascend": null,
+   "DHCS": null,
+   "DSN Atlas": null,
+   "eClinicalWorks": null,
+   "Elation": null,
+   "EyeMed": null,
+   "EZDerm": null,
+   "Glace": null,
+   "Health Net Provider": null,
+   "MEDENT": null,
+   "MedPoint Management": null,
+   "Netsmart": null,
+   "Pear": null,
+   "Preferred Ipa": null,
+   "TherapyNotes": null,
+   "UnitedHealthcare": null,
+   "UnitedHealthCare Member": null,
+   "Zedmed": null
+  }
+ },
+ "claims": {
+  "hash": "bb1a1f44a317",
+  "changedAt": null
+ },
+ "yc": {
+  "day": "2026-12-31",
+  "ids": [
+   "30218",
+   "30265",
+   "30399",
+   "30429",
+   "30457",
+   "30491",
+   "30529",
+   "30533",
+   "30557",
+   "30641",
+   "30657",
+   "30666",
+   "30735",
+   "30754",
+   "30778",
+   "30997",
+   "31025",
+   "31085",
+   "31109",
+   "31122",
+   "31183",
+   "31326",
+   "31418",
+   "31477",
+   "31493",
+   "31552",
+   "31553",
+   "32193",
+   "33062",
+   "33314",
+   "35125",
+   "36181",
+   "37434",
+   "37831",
+   "38556"
+  ]
+ },
+ "pages": {
+  "ev_hfma": {
+   "hash": "578060a7e843",
+   "changedAt": null
+  },
+  "ev_dive": {
+   "hash": "26e543088d9d",
+   "changedAt": null
+  },
+  "ev_nextech": {
+   "hash": "60df0695bf5b",
+   "changedAt": null
+  },
+  "ev_aad": {
+   "hash": "fa634c0b5f91",
+   "changedAt": null
+  },
+  "ev_histalk": {
+   "hash": null,
+   "changedAt": null
+  },
+  "ev_hbmainn": {
+   "hash": "953c9502eca3",
+   "changedAt": null
+  },
+  "ev_mgma": {
+   "hash": "2d39c0f1c062",
+   "changedAt": null
+  },
+  "ev_momentum": {
+   "hash": "5b52082ee271",
+   "changedAt": null
+  },
+  "ev_hbmarc": {
+   "hash": "e1d7a167aa86",
+   "changedAt": null
+  },
+  "ev_vive": {
+   "hash": "4d054e82634f",
+   "changedAt": null
+  },
+  "hlth26": {
+   "hash": "32a1969f9f2c",
+   "changedAt": null
+  },
+  "ev_himss": {
+   "hash": "85dad8cb19a6",
+   "changedAt": null
+  },
+  "ev_naatp": {
+   "hash": "7b8393e5a6f1",
+   "changedAt": null
+  },
+  "ev_hlth": {
+   "hash": "b56cd3db57e6",
+   "changedAt": null
+  },
+  "ev_hbmaint": {
+   "hash": "9d53922c872f",
+   "changedAt": null
+  }
+ },
+ "trail": {
+  "https://asteroid.ai/": [
+   "Asteroid",
+   "Y Combinator",
+   "OpenAI",
+   "Hugging Face",
+   "HIPAA Compliant",
+   "Moonset Health",
+   "Thyme Care",
+   "Prosper",
+   "Vitable Health",
+   "Develop Health",
+   "ClassPass",
+   "Trifetch",
+   "InsurGrid",
+   "Aegis",
+   "Mederva Health",
+   "Kaigo Health",
+   "Long Tail Health",
+   "Clinicframe",
+   "Delfa",
+   "Strala",
+   "Jon O&#x27;Donnell",
+   "SOC 2 Type II Compliant",
+   "Eligibility checks across payer portals",
+   "Insurance enrollment back office",
+   "Credentialing &amp; verification",
+   "Building the bridge costs engineers",
+   "The integrations are already built",
+   "Generated API",
+   "Script",
+   "Agent",
+   "Discover",
+   "Reverse engineer",
+   "Call",
+   "Code",
+   "MCP server",
+   "CLI",
+   "SDKs and git",
+   "Build it yourself",
+   "Product",
+   "Workflows",
+   "Company",
+   "Legal"
+  ],
+  "https://cloudcruise.com/": [
+   "Medallion",
+   "Adaptive Innovations",
+   "Ship workflows in hours, not&nbsp;weeks.",
+   "From prompt to working script",
+   "Parameterized from the start",
+   "Parameterized from the&nbsp;start",
+   "Structured data extraction built in",
+   "Auto-scaling concurrency",
+   "Deterministic execution",
+   "Built-in stealth",
+   "Custom error codes",
+   "Full observability"
+  ],
+  "https://www.stedi.com/customers": [
+   "SimplePractice",
+   "Genome Medical",
+   "SPRY",
+   "Eleanor Health",
+   "Vector Health",
+   "Light-it",
+   "Candid Health",
+   "Vinta",
+   "Medically Modern",
+   "CombineHealth",
+   "Tennr",
+   "Blueberry Pediatrics",
+   "Wellmind",
+   "Televero Behavioral Health",
+   "LigoLab",
+   "Pointcare",
+   "Lumary",
+   "Cair Health",
+   "StoriiCare",
+   "EliseAI",
+   "Ritten",
+   "Pair Team",
+   "Cube Therapy Billing",
+   "Substrate",
+   "Berry Street",
+   "Nao Medical",
+   "Yuzu Health",
+   "PQT Health",
+   "Adonis",
+   "Sunbound",
+   "Nirvana",
+   "Magicare",
+   "Building Strength Recovery",
+   "Nirmitee.io",
+   "Athelas",
+   "Grow Therapy",
+   "Medplum",
+   "Notable",
+   "Planet DDS",
+   "Prompt Health",
+   "HIPAA certified",
+   "HITRUST certified",
+   "SOC 2 certified",
+   "Addition",
+   "Bloomberg Beta",
+   "First Round Capital",
+   "Stripe",
+   "USV"
+  ],
+  "https://www.metriport.com/customers": [
+   "Cercanos Care and Metriport",
+   "EasyHealth and Metriport",
+   "Color Health and Metriport",
+   "Brightside Health and Metriport",
+   "Canvas Medical and Metriport",
+   "EasyHealth Makes Every Visit Count"
+  ],
+  "https://www.elationhealth.com/integrations/": [
+   "Elation Health",
+   "Acadian Diagnostic Laboratories",
+   "Access Medical Labs",
+   "Accureference",
+   "Accurate Diagnostic Labs",
+   "ACL Laboratories",
+   "Alabama immunization registry",
+   "Vac Trak Alaska immunization registry",
+   "Alliance Diagnostics",
+   "Alliance Labs",
+   "American Bio-Clinical Laboratories",
+   "American Clinical Solutions",
+   "American Esoteric Laboratories",
+   "American Health Associates",
+   "Luminis Health",
+   "Apex Laboratory Inc.",
+   "Arbor Diagnostics",
+   "Software Finder 2026 Excellence Award",
+   "EHR Software Integration FAQs"
+  ],
+  "https://www.opendental.com/site/programbridges.html": [
+   "Home",
+   "Business Associate Agreements",
+   "Native Integrations",
+   "Imaging Software",
+   "Other Software",
+   "Bridge Requests"
+  ]
+ },
+ "gate": {
+  "warmtrail": "2026-12-31",
+  "marketplaces": "2026-12-31",
+  "docs": "2026-12-31"
+ },
+ "out": {
+  "warmtrail": {
+   "day": "2026-12-31",
+   "signals": [
+    {
+     "id": "7b09a2f0a7ca",
+     "kind": "warm_trail",
+     "title": "Thyme Care is named on Asteroid's home page",
+     "source": "Asteroid's home page",
+     "url": "https://asteroid.ai/",
+     "date": "2026-12-31",
+     "entities": [
+      "thyme"
+     ],
+     "st": "TN"
+    },
+    {
+     "id": "baab0de787cc",
+     "kind": "warm_trail",
+     "title": "Valerie Health is named on CloudCruise's home page",
+     "source": "CloudCruise's home page",
+     "url": "https://cloudcruise.com/",
+     "date": "2026-12-31",
+     "entities": [
+      "valerie"
+     ],
+     "st": "CA"
+    },
+    {
+     "id": "a13564bba725",
+     "kind": "warm_trail",
+     "title": "Charta Health is named on CloudCruise's home page",
+     "source": "CloudCruise's home page",
+     "url": "https://cloudcruise.com/",
+     "date": "2026-12-31",
+     "entities": [
+      "charta"
+     ],
+     "st": "CA"
+    },
+    {
+     "id": "e863facaf6c1",
+     "kind": "warm_trail",
+     "title": "Substrate is named on CloudCruise's home page",
+     "source": "CloudCruise's home page",
+     "url": "https://cloudcruise.com/",
+     "date": "2026-12-31",
+     "entities": [
+      "substrate"
+     ],
+     "st": "CA"
+    },
+    {
+     "id": "db36d4349dd0",
+     "kind": "warm_trail",
+     "title": "Tennr is named on Stedi's customers page",
+     "source": "Stedi's customers page",
+     "url": "https://www.stedi.com/customers",
+     "date": "2026-12-31",
+     "entities": [
+      "tennr"
+     ],
+     "st": "NY"
+    },
+    {
+     "id": "95bfe018405a",
+     "kind": "warm_trail",
+     "title": "Adonis is named on Stedi's customers page",
+     "source": "Stedi's customers page",
+     "url": "https://www.stedi.com/customers",
+     "date": "2026-12-31",
+     "entities": [
+      "adonis"
+     ],
+     "st": "NY"
+    },
+    {
+     "id": "f4501e085d6c",
+     "kind": "warm_trail",
+     "title": "Candid Health is named on Stedi's customers page",
+     "source": "Stedi's customers page",
+     "url": "https://www.stedi.com/customers",
+     "date": "2026-12-31",
+     "entities": [
+      "candid"
+     ],
+     "st": "CA"
+    },
+    {
+     "id": "12879fe22d10",
+     "kind": "warm_trail",
+     "title": "Substrate is named on Stedi's customers page",
+     "source": "Stedi's customers page",
+     "url": "https://www.stedi.com/customers",
+     "date": "2026-12-31",
+     "entities": [
+      "substrate"
+     ],
+     "st": "CA"
+    },
+    {
+     "id": "5773bacccf4c",
+     "kind": "warm_trail",
+     "title": "CombineHealth is named on Stedi's customers page",
+     "source": "Stedi's customers page",
+     "url": "https://www.stedi.com/customers",
+     "date": "2026-12-31",
+     "entities": [
+      "combinehealth"
+     ],
+     "st": "CA"
+    }
+   ],
+   "projects": []
+  },
+  "marketplaces": {
+   "day": "2026-12-31",
+   "signals": [
+    {
+     "id": "efb541e1cd7d",
+     "kind": "marketplace",
+     "title": "Overjet is named on Open Dental's program bridges page",
+     "source": "Open Dental's program bridges page",
+     "url": "https://www.opendental.com/site/programbridges.html",
+     "date": "2026-12-31",
+     "entities": [
+      "overjet"
+     ],
+     "st": "MA"
+    }
+   ],
+   "projects": []
+  },
+  "docs": {
+   "day": "2026-12-31",
+   "signals": [
+    {
+     "id": "7f4be14eeeae",
+     "kind": "ehr_gap",
+     "title": "Medsender lists TherapyNotes as \"upon request\". Tross has it live",
+     "source": "Docs watch",
+     "url": "https://medsender.com/integrations",
+     "date": "2026-12-31",
+     "entities": [
+      "medsender"
+     ],
+     "st": "NY"
+    },
+    {
+     "id": "b69b45b4c903",
+     "kind": "ehr_gap",
+     "title": "Medsender lists Practice Fusion as \"upon request\"",
+     "source": "Docs watch",
+     "url": "https://medsender.com/integrations",
+     "date": "2026-12-31",
+     "entities": [
+      "medsender"
+     ],
+     "st": "NY"
+    },
+    {
+     "id": "592b830954af",
+     "kind": "ehr_gap",
+     "title": "Medsender lists Compulink as \"upon request\"",
+     "source": "Docs watch",
+     "url": "https://medsender.com/integrations",
+     "date": "2026-12-31",
+     "entities": [
+      "medsender"
+     ],
+     "st": "NY"
+    },
+    {
+     "id": "c73a1b8924e6",
+     "kind": "ehr_gap",
+     "title": "Avoca Systems lists athenahealth as \"coming soon\". Tross has it live",
+     "source": "Docs watch",
+     "url": "https://www.avocasystems.com/integrations",
+     "date": "2026-12-31",
+     "entities": [
+      "avoca"
+     ],
+     "st": "CA"
+    },
+    {
+     "id": "d1fa75d63435",
+     "kind": "ehr_gap",
+     "title": "Avoca Systems lists eClinicalWorks as \"coming soon\". Tross has it live",
+     "source": "Docs watch",
+     "url": "https://www.avocasystems.com/integrations",
+     "date": "2026-12-31",
+     "entities": [
+      "avoca"
+     ],
+     "st": "CA"
+    }
+   ],
+   "projects": []
+  },
+  "chatter": {
+   "day": "2026-12-31",
+   "signals": [
+    {
+     "id": "d86d10ac399c",
+     "kind": "chatter",
+     "title": "\"Location: Bengaluru, India (UTC+5:30) Remote: Yes. Happy to overlap with EU or US East hours Willing to relocate: Yes, f\"",
+     "source": "HN",
+     "url": "https://news.ycombinator.com/item?id=50857301",
+     "date": "2026-12-11",
+     "entities": []
+    }
+   ],
+   "projects": []
+  }
+ },
+ "docs": {
+  "relatient": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "Greenway",
+   "Epic",
+   "Oracle Health"
+  ],
+  "vocca": [
+   "athenahealth",
+   "Elation",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Greenway",
+   "Dentrix",
+   "Open Dental",
+   "Denticon",
+   "Curve Dental"
+  ],
+  "assort": [
+   "athenahealth"
+  ],
+  "prosper": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "ModMed",
+   "NextGen",
+   "DrChrono",
+   "Greenway",
+   "Nextech",
+   "EZDerm",
+   "Epic",
+   "Oracle Health"
+  ],
+  "hellopatient": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Denticon",
+   "Epic"
+  ],
+  "medsender": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Practice Fusion",
+   "Greenway",
+   "Nextech",
+   "Compulink",
+   "SimplePractice",
+   "TherapyNotes",
+   "Valant",
+   "Netsmart",
+   "WebPT",
+   "Healthie",
+   "Office Ally",
+   "EZDerm",
+   "Epic",
+   "MEDITECH"
+  ],
+  "shasta": [
+   "athenahealth",
+   "eClinicalWorks",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "WebPT",
+   "Epic"
+  ],
+  "artera": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Greenway",
+   "Netsmart",
+   "Epic",
+   "MEDITECH"
+  ],
+  "luma": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "Greenway",
+   "Nextech",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "suki": [
+   "athenahealth",
+   "Epic",
+   "MEDITECH"
+  ],
+  "insight": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "DrChrono",
+   "Epic"
+  ],
+  "talkie": [
+   "athenahealth",
+   "Elation",
+   "ModMed",
+   "AdvancedMD"
+  ],
+  "linear": [
+   "athenahealth",
+   "eClinicalWorks",
+   "NextGen",
+   "Greenway"
+  ],
+  "freed": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "Practice Fusion",
+   "SimplePractice",
+   "Kipu"
+  ],
+  "twofold": [
+   "athenahealth",
+   "eClinicalWorks",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Practice Fusion",
+   "SimplePractice",
+   "TherapyNotes",
+   "Valant",
+   "Healthie",
+   "Office Ally",
+   "Epic"
+  ],
+  "healos": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Practice Fusion",
+   "Greenway",
+   "Nextech",
+   "Compulink",
+   "Dentrix",
+   "Eaglesoft",
+   "Open Dental",
+   "Curve Dental",
+   "SimplePractice",
+   "TherapyNotes",
+   "Kipu",
+   "Valant",
+   "Netsmart",
+   "WebPT",
+   "MOSAIQ",
+   "Healthie",
+   "Zedmed",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "scribeemr": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Practice Fusion",
+   "Greenway",
+   "SimplePractice",
+   "TherapyNotes",
+   "Valant",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "mend": [
+   "athenahealth",
+   "eClinicalWorks",
+   "NextGen",
+   "Kipu",
+   "Netsmart",
+   "Epic",
+   "Oracle Health"
+  ],
+  "curogram": [
+   "athenahealth",
+   "eClinicalWorks",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Oracle Health"
+  ],
+  "superdial": [
+   "athenahealth",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Dentrix Ascend",
+   "Open Dental",
+   "Epic"
+  ],
+  "ascertain": [],
+  "charta": [
+   "athenahealth"
+  ],
+  "adonis": [
+   "athenahealth",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Office Ally",
+   "Epic",
+   "Availity"
+  ],
+  "amperos": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "Dentrix",
+   "Epic"
+  ],
+  "candid": [
+   "Elation",
+   "Healthie"
+  ],
+  "xpertdox": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "Epic"
+  ],
+  "collectly": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Nextech",
+   "Compulink",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "droidal": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Practice Fusion",
+   "Greenway",
+   "Nextech",
+   "Compulink",
+   "Dentrix Ascend",
+   "Dentrix",
+   "Eaglesoft",
+   "Open Dental",
+   "Denticon",
+   "Curve Dental",
+   "SimplePractice",
+   "TherapyNotes",
+   "Kipu",
+   "Ritten",
+   "Valant",
+   "Netsmart",
+   "WebPT",
+   "OncoEMR",
+   "MOSAIQ",
+   "ARIA",
+   "Healthie",
+   "Canvas",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "infinx": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "Greenway",
+   "Epic",
+   "Oracle Health",
+   "Availity"
+  ],
+  "plutus": [
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra"
+  ],
+  "vee": [
+   "athenahealth",
+   "eClinicalWorks",
+   "NextGen",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "kairos": [
+   "Dentrix",
+   "Eaglesoft",
+   "Open Dental"
+  ],
+  "altair": [
+   "athenahealth",
+   "eClinicalWorks",
+   "NextGen",
+   "AdvancedMD",
+   "Tebra",
+   "DrChrono",
+   "Office Ally",
+   "Epic",
+   "Availity",
+   "Waystar",
+   "UnitedHealthcare"
+  ],
+  "cesara": [
+   "Epic",
+   "MEDITECH",
+   "Availity",
+   "Waystar"
+  ],
+  "avoca": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "beacon": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Elation",
+   "NextGen",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "taiga": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Tebra",
+   "SimplePractice",
+   "WebPT",
+   "Epic"
+  ],
+  "framewise": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "Epic",
+   "Oracle Health"
+  ],
+  "hubble": [
+   "athenahealth",
+   "Epic",
+   "UnitedHealthcare"
+  ],
+  "lunabill": [
+   "Epic",
+   "Oracle Health",
+   "Availity",
+   "Waystar"
+  ],
+  "clicks": [
+   "athenahealth",
+   "eClinicalWorks",
+   "ModMed",
+   "NextGen",
+   "Epic",
+   "Oracle Health",
+   "MEDITECH"
+  ],
+  "patientdesk": [
+   "Dentrix",
+   "Eaglesoft",
+   "Open Dental"
+  ],
+  "pelica": [
+   "athenahealth",
+   "eClinicalWorks",
+   "Epic",
+   "Oracle Health",
+   "UnitedHealthcare"
+  ],
+  "claimhealth": [
+   "Availity"
+  ]
+ },
+ "history": [
+  {
+   "date": "2026-12-31",
+   "sources": 14,
+   "sourcesOk": 12,
+   "signals": 155,
+   "newSignals": 155,
+   "projects": 21,
+   "newProjects": 21,
+   "projectValue": 0,
+   "delays": 0,
+   "dataCenters": 0,
+   "accountsWithLive": 33,
+   "hiring": 13,
+   "discovered": 0,
+   "newDiscovered": 0,
+   "hiringNow": 24,
+   "gapsOpen": 3,
+   "rcmEmployers": 0,
+   "connectorMatches": 46,
+   "callThisWeek": 7,
+   "newProspects": 21
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "gtm-engine",
+  "private": true,
+  "type": "module",
+  "description": "A daily go-to-market engine: a static site that shows who to call and why, refreshed by GitHub Actions.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "validate": "node tools/validate.mjs",
+    "qa": "node tools/qa.mjs",
+    "engine": "node pipeline/run.mjs",
+    "offline": "node --import ./tools/offline-fetch.mjs pipeline/run.mjs",
+    "serve": "node tools/serve.mjs",
+    "publish": "node tools/publish.mjs"
+  }
+}

@@ -1,0 +1,9 @@
+# Strings that only the Origin engine uses. validate.mjs fails any other engine that still contains them.
+# Keep this to proper nouns and URLs: a company in the same industry may legitimately say "drywall" or "AWCI".
+OG-1
+origin.tech
+Artila
+Origin's robot
+Origin's NYC
+Origin's founders
+origin-gtm-engine

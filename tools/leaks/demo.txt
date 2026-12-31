@@ -1,0 +1,6 @@
+# Words that only the demo engine uses. validate.mjs fails any other engine that still contains them.
+Kestrel
+Aravali Finance
+Deccan Credit
+Demo Lending Summit
+kestrel.example

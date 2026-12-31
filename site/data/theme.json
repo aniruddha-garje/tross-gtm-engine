@@ -1,0 +1,8 @@
+{
+  "why": "Orange and near black from ontross.com. Inter and JetBrains Mono are the closest Google Fonts to the type on that site.",
+  "accent": "#ff5600",
+  "fonts": {
+    "sans": { "family": "Inter", "weights": [300, 400, 500, 600, 700] },
+    "mono": { "family": "JetBrains Mono", "weights": [400, 500, 600] }
+  }
+}
