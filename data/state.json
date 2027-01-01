@@ -182,7 +182,16 @@
   "n:259a2836b622": "2026-12-31",
   "n:7286ce5f1a78": "2026-12-31",
   "n:648ffbfd4566": "2026-12-31",
-  "n:b5821e01c3c1": "2026-12-31"
+  "n:b5821e01c3c1": "2026-12-31",
+  "n:cdb66248922f": "2027-01-01",
+  "n:0e50b79677cd": "2027-01-01",
+  "n:1d9c8f220e07": "2027-01-01",
+  "n:300861a00b1b": "2027-01-01",
+  "n:ceb29f32c543": "2027-01-01",
+  "n:191bc7a884c4": "2027-01-01",
+  "n:79d1ff1e5b00": "2027-01-01",
+  "n:fab22b942ff2": "2027-01-01",
+  "n:f2aca082db2a": "2027-01-01"
  },
  "apify": {
   "month": "2026-12",
@@ -190,7 +199,7 @@
   "runs": []
  },
  "connectors": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "integrations": 22,
   "operations": 398,
   "systems": {
@@ -248,7 +257,7 @@
   "changedAt": null
  },
  "yc": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "ids": [
    "30218",
    "30265",
@@ -289,20 +298,20 @@
  },
  "pages": {
   "ev_hfma": {
-   "hash": "578060a7e843",
-   "changedAt": null
+   "hash": "a5f567013c01",
+   "changedAt": "2027-01-01"
   },
   "ev_dive": {
-   "hash": "89a882fc912f",
-   "changedAt": "2026-12-31"
+   "hash": "3e4882f282fe",
+   "changedAt": "2027-01-01"
   },
   "ev_nextech": {
    "hash": "60df0695bf5b",
    "changedAt": null
   },
   "ev_aad": {
-   "hash": "fa634c0b5f91",
-   "changedAt": null
+   "hash": "412e0e9e6793",
+   "changedAt": "2027-01-01"
   },
   "ev_histalk": {
    "hash": null,
@@ -333,8 +342,8 @@
    "changedAt": null
   },
   "ev_himss": {
-   "hash": "85dad8cb19a6",
-   "changedAt": null
+   "hash": "20d0e36cb4c8",
+   "changedAt": "2027-01-01"
   },
   "ev_naatp": {
    "hash": "7b8393e5a6f1",
@@ -701,7 +710,7 @@
    "projects": []
   },
   "chatter": {
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "signals": [
     {
      "id": "d86d10ac399c",
@@ -1156,6 +1165,28 @@
    "newSignals": 154,
    "projects": 21,
    "newProjects": 21,
+   "projectValue": 0,
+   "delays": 0,
+   "dataCenters": 0,
+   "accountsWithLive": 33,
+   "hiring": 13,
+   "discovered": 0,
+   "newDiscovered": 0,
+   "hiringNow": 24,
+   "gapsOpen": 3,
+   "rcmEmployers": 0,
+   "connectorMatches": 46,
+   "callThisWeek": 7,
+   "newProspects": 21
+  },
+  {
+   "date": "2027-01-01",
+   "sources": 14,
+   "sourcesOk": 12,
+   "signals": 151,
+   "newSignals": 9,
+   "projects": 21,
+   "newProjects": 0,
    "projectValue": 0,
    "delays": 0,
    "dataCenters": 0,
