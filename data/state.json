@@ -191,7 +191,17 @@
   "n:191bc7a884c4": "2027-01-01",
   "n:79d1ff1e5b00": "2027-01-01",
   "n:fab22b942ff2": "2027-01-01",
-  "n:f2aca082db2a": "2027-01-01"
+  "n:f2aca082db2a": "2027-01-01",
+  "n:c9ca42d2a4dc": "2027-01-02",
+  "n:d2ecf9f9ed82": "2027-01-02",
+  "n:b368d7fec743": "2027-01-02",
+  "n:39a458d12b49": "2027-01-02",
+  "n:f0dbac58a83e": "2027-01-02",
+  "n:595b591f8c0a": "2027-01-02",
+  "n:5e1c2ebc45c5": "2027-01-02",
+  "n:b530ef856b0c": "2027-01-02",
+  "n:7ed6c40e21e6": "2027-01-02",
+  "n:5d1d82cdae3f": "2027-01-02"
  },
  "apify": {
   "month": "2026-12",
@@ -199,7 +209,7 @@
   "runs": []
  },
  "connectors": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "integrations": 22,
   "operations": 398,
   "systems": {
@@ -257,7 +267,7 @@
   "changedAt": null
  },
  "yc": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "ids": [
    "30218",
    "30265",
@@ -302,8 +312,8 @@
    "changedAt": "2027-01-01"
   },
   "ev_dive": {
-   "hash": "3e4882f282fe",
-   "changedAt": "2027-01-01"
+   "hash": "15528c9e9145",
+   "changedAt": "2027-01-02"
   },
   "ev_nextech": {
    "hash": "60df0695bf5b",
@@ -710,7 +720,7 @@
    "projects": []
   },
   "chatter": {
-   "day": "2027-01-01",
+   "day": "2027-01-02",
    "signals": [
     {
      "id": "d86d10ac399c",
@@ -1185,6 +1195,28 @@
    "sourcesOk": 12,
    "signals": 151,
    "newSignals": 9,
+   "projects": 21,
+   "newProjects": 0,
+   "projectValue": 0,
+   "delays": 0,
+   "dataCenters": 0,
+   "accountsWithLive": 33,
+   "hiring": 13,
+   "discovered": 0,
+   "newDiscovered": 0,
+   "hiringNow": 24,
+   "gapsOpen": 3,
+   "rcmEmployers": 0,
+   "connectorMatches": 46,
+   "callThisWeek": 7,
+   "newProspects": 21
+  },
+  {
+   "date": "2027-01-02",
+   "sources": 14,
+   "sourcesOk": 12,
+   "signals": 150,
+   "newSignals": 10,
    "projects": 21,
    "newProjects": 0,
    "projectValue": 0,
